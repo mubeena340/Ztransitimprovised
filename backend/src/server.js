@@ -1,7 +1,12 @@
 import 'dotenv/config';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import transitRoutes from './routes/transit.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const FRONTEND_DIST = path.resolve(__dirname, '../../frontend/dist');
 
 const app = express();
 const PORT = process.env.PORT || 5050;
@@ -19,6 +24,11 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.use('/api', transitRoutes);
+
+app.use(express.static(FRONTEND_DIST));
+app.get('*', (_req, res) => {
+  res.sendFile(path.join(FRONTEND_DIST, 'index.html'));
+});
 
 app.use((err, _req, res, _next) => {
   console.error('[BharatMove Error]', err.message);
