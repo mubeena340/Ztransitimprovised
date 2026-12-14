@@ -1,0 +1,35 @@
+{
+  "journeys": [
+    {
+      "id": "j-1",
+      "from": "Chennai Central",
+      "to": "Guindy",
+      "mode": "Metro",
+      "date": "2026-12-13",
+      "distanceKm": 12,
+      "fareRs": 30,
+      "bookingRef": "CMRL-88412",
+      "status": "Completed"
+    },
+    {
+      "id": "j-2",
+      "from": "Home (Tambaram)",
+      "to": "College (Guindy)",
+      "mode": "Train",
+      "date": "2026-12-11",
+      "distanceKm": 18,
+      "fareRs": 10,
+      "bookingRef": "UTS-33910",
+      "status": "Completed"
+    }
+  ],
+  "savedRoutes": [
+    {
+      "id": "sr-1",
+      "label": "Home → College",
+      "from": "Tambaram",
+      "to": "Guindy",
+      "mode": "Train"
+    }
+  ]
+}

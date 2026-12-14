@@ -1,0 +1,17 @@
+[
+  {
+    "id": "rep_1797068821312",
+    "cityId": "chennai",
+    "city": "Chennai",
+    "from": "Guindy",
+    "to": "T. Nagar",
+    "mode": "auto",
+    "costRs": 120,
+    "durationMins": 22,
+    "crowdLevel": "Seats Available",
+    "authorName": "ChennaiCommuter",
+    "role": "Commuter / Blogger",
+    "notes": "Share auto available near Guindy Metro Gate 2",
+    "createdAt": "2026-12-12T09:47:01.312Z"
+  }
+]

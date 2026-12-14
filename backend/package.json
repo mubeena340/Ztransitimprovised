@@ -1,0 +1,17 @@
+{
+  "name": "bharatmove-backend",
+  "version": "1.0.0",
+  "description": "BharatMove - All-India Multimodal Public Transport Assistant (Bus, Metro, Rail, Auto, Cab, Ferry)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

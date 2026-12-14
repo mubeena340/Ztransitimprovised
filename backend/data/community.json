@@ -1,0 +1,48 @@
+{
+  "posts": [
+    {
+      "id": "post-1",
+      "username": "Ananya_R",
+      "city": "Chennai",
+      "postType": "Travel Tip",
+      "location": "Chennai Central → Guindy (Metro)",
+      "description": "Taking the Blue Line Metro from Central to Guindy during 9 AM peak saves ~35 mins compared to Anna Salai bus traffic. Exit Gate B has a working elevator.",
+      "imageUrl": "",
+      "createdAt": "2026-12-12T23:47:15.647Z",
+      "likes": 18,
+      "comments": [
+        {
+          "id": "c-1",
+          "username": "Karthik_M",
+          "text": "Confirmed! Gate B lift is super helpful.",
+          "createdAt": "2026-12-13T01:47:15.648Z"
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "username": "Vikram_S",
+      "city": "Chennai",
+      "category": "Overcrowded Bus",
+      "routeOrStation": "21G (Broadway - Tambaram)",
+      "description": "Heavy evening crowd at Guindy Industrial Estate stop.",
+      "createdAt": "2026-12-13T04:22:15.648Z",
+      "expiresAt": "2026-12-13T10:22:15.648Z",
+      "confirmations": 4,
+      "flags": 0
+    }
+  ],
+  "contributors": {
+    "Ananya_R": {
+      "points": 165
+    },
+    "Vikram_S": {
+      "points": 65
+    },
+    "Karthik_M": {
+      "points": 25
+    }
+  }
+}
